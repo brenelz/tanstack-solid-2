@@ -6,8 +6,9 @@ export const getRouter = () => {
   const router = createTanStackRouter({
     routeTree,
     defaultPreload: 'intent',
-    defaultPreloadDelay: 0,
     scrollRestoration: true,
+    defaultErrorComponent: () => <div>Error</div>,
+    defaultNotFoundComponent: () => <div>Not Found</div>
   });
 
   return router;
