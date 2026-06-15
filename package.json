@@ -8,7 +8,9 @@
   },
   "dependencies": {
     "@solidjs/web": "2.0.0-beta.14",
+    "@tanstack/solid-query": "^6.0.0-beta.4",
     "@tanstack/solid-router": "^2.0.0-beta.21",
+    "@tanstack/solid-router-ssr-query": "^2.0.0-beta.22",
     "@tanstack/solid-start": "^2.0.0-beta.22",
     "solid-js": "2.0.0-beta.14"
   },
