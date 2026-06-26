@@ -7,12 +7,12 @@
     "build": "vite build"
   },
   "dependencies": {
-    "@solidjs/web": "2.0.0-beta.14",
-    "@tanstack/solid-query": "^6.0.0-beta.4",
-    "@tanstack/solid-router": "^2.0.0-beta.21",
-    "@tanstack/solid-router-ssr-query": "^2.0.0-beta.22",
-    "@tanstack/solid-start": "^2.0.0-beta.22",
-    "solid-js": "2.0.0-beta.14"
+    "@solidjs/web": "2.0.0-beta.15",
+    "@tanstack/solid-query": "^6.0.0-beta.5",
+    "@tanstack/solid-router": "^2.0.0-beta.22",
+    "@tanstack/solid-router-ssr-query": "^2.0.0-beta.24",
+    "@tanstack/solid-start": "^2.0.0-beta.23",
+    "solid-js": "2.0.0-beta.15"
   },
   "devDependencies": {
     "vite": "^8.0.14",
